@@ -7,4 +7,4 @@ Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o 
 
 ## Índice
 [Instalação do Git](./instalacaoGit.md)
-[Obtenção do email gerado pelom GitHub](./mailgerado.md)
+[Obtenção do email gerado pelo GitHub](./mailgerado.md)
