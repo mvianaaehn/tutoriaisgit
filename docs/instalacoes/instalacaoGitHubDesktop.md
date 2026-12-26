@@ -9,3 +9,5 @@
  ![Autenticação efetuada](./asset/imgs/installGitHubDesktop5.png)
 5.	Após a instalação, abrir o GitHub Desktop e ver e analisar as opções no GitHub Desktop em File  Options;
 ![Verificação da configuração](./asset/imgs/installGitHubDesktop6.png){:height="400 px" width="350px"} ![sequinte](./asset/imgs/seta.png){:height="48 px" width="48px"} ![Verificação da configuração](./asset/imgs/installGitHubDesktop7.png){:height="400 px" width="350px"}
+
+[Índice](../readme.md)

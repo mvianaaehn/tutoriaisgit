@@ -10,4 +10,4 @@
 - Ajustar o nome do Branch inicial para os novos repositórios, ativando o elemento “Override de default Branch name for News repositories” e indicando “main” como nome do branch inicial por defeito (atualmente é este o nome mais aceite por defeito); 
 ![Janela da definição do nome por defeito do branch principal](./asset/imgs/gitinstall5.png)
  
-[Índice](./readme.md)
+[Índice](../readme.md)

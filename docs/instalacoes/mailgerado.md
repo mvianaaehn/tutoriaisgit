@@ -5,4 +5,4 @@
 3.	Selecionar e copiar o email do GitHub (localizado em 3) para utilizações futuras;
 4.	Opcionalmente, pode ativar/desativar as opções “Keep my email addresses private” (4) e “Block command line pushes that expose my email” (5).
 
-[Índice](./readme.md)
+[Índice](../readme.md)

@@ -6,5 +6,10 @@
 Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o Git, GitHub e GitHub Desktop. 
 
 ## Índice
-[Instalação do Git](./instalacaoGit.md)
-[Obtenção do email gerado pelo GitHub](./mailgerado.md)
+### Instalação
+[Instalação do Git](./instalacoes/instalacaoGit.md)
+[Obtenção do email gerado pelo GitHub](./instalacoes/mailgerado.md)
+[Instalação do GitHub Desktop](./instalacoes/instalacaoGitHubDesktop.md)
+[Configurações Globais relevantes do Git (Terminal)](./instalacoes/configglobais.md)
+
+### Gestão de repositórios (Terminal) 

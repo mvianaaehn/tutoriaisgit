@@ -33,3 +33,5 @@ Onde:
 
 Onde:
 ```"nome do editor``` - substituir pelo nome do editor. Pode assumir, por exemplo, os valores de ```"code --wait"```, ```"subl -n -w"```, ```"vim"```, ```"nano"``` para ***Visual Studio Code***, ***Sublime Text***, ***Vim*** e ***Nano***, respetivamente.
+
+[Índice](../readme.md)
