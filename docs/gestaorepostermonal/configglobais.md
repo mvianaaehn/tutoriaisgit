@@ -22,7 +22,7 @@ Onde:
 
 Onde:
 
-```“mail@user.dom”``` – substituir pelo email utilizado para gerir os repositórios (normalmente utiliza-se o email do utilizador gerado pelo GitHub). 
+```“mail@user.dom”``` – substituir pelo email utilizado para gerir os repositórios. normalmente utiliza-se o email do utilizador gerado pelo GitHub ([ver como obter](../instalacoes/mailgerado.md)). 
 
 ## Verificar as configurações globais definidas
 
