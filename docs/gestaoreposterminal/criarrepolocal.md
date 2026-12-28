@@ -41,8 +41,10 @@ Onde:
 >> Este comando permite obter várias informações, nomeadamente:
 >> - O branch atual;
 >> - O estado do *commits*;
->> - O estado do ficheiros do projeto que podem assumir os seguintes valores:
+>> - O estado do ficheiros do projeto. Podem assumir os seguintes valores:
 >>   - ***untracked*** - ficheiro(s) ignorado(s), isto é, ainda não controlado(s) pelo Git;
 >>   - ***tracked*** - ficheiro(s) controlado(s) e monitorizado(s) pelo Git;
 >>   - ***commited*** - ficheiro(s) e respetivo histórico guardado(s) pelo Git;
 >> - As tarefas pendentes.   
+
+[Índice](../readme.md)
