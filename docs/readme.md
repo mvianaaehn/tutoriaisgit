@@ -1,6 +1,6 @@
 # Tutoriais do Git, GitHub e GitHub Desktop
 
-![Imagem de apresentação](./asset/imgs/Tutorial1.png)
+![Imagem de apresentação](./assets/imgs/Tutorial1.png)
 
 ## Apresentação
 

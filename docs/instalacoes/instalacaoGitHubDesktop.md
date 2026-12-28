@@ -20,8 +20,8 @@
 
 5.	Após a instalação, abrir o GitHub Desktop e ver e analisar as opções no GitHub Desktop em File  Options;
 
-> ![Verificação da configuração](./asset/imgs/installGitHubDesktop6.png)
+> ![Verificação da configuração](./assets/imgs/installGitHubDesktop6.png)
 >
->![Verificação da configuração](./asset/imgs/installGitHubDesktop7.png)
+>![Verificação da configuração](./assets/imgs/installGitHubDesktop7.png)
 
 [Índice](../readme.md)

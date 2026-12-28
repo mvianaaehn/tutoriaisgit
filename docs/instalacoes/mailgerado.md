@@ -4,7 +4,7 @@
 
 2.	Aceder à opção “Settings” (1) no menu do perfil. Encontra o email gerado pelo GitHub na secção “Emails” (2), como assinalado na imagem:
 
-> ![Página de definições do GitHub](./asset/imgs/definicoesgithub.png)
+> ![Página de definições do GitHub](./assets/imgs/definicoesgithub.png)
 
 3.	Selecionar e copiar o email do GitHub (localizado em 3) para utilizações futuras;
 

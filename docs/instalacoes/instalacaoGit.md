@@ -10,14 +10,14 @@
 
 - Manter os componentes selecionados e ativar o componente “(NEW) A Git bash profile to Windows Terminal”;
 
-> ![Janela de seleção de componente a instalar](./asset/imgs/gitinstall3.png)
+> ![Janela de seleção de componente a instalar](./assets/imgs/gitinstall3.png)
 
 - Escolher o editor por defeito utilizado no desenvolvimento (no nosso caso, o Visual Studio Code);
 
-> ![Janela de escolha do editor por defeito para o Git](./asset/imgs/gitinstall4.png) 
+> ![Janela de escolha do editor por defeito para o Git](./assets/imgs/gitinstall4.png) 
 
 - Ajustar o nome do Branch inicial para os novos repositórios, ativando o elemento “Override de default Branch name for News repositories” e indicando “main” como nome do branch inicial por defeito (atualmente é este o nome mais aceite por defeito); 
 
-> ![Janela da definição do nome por defeito do branch principal](./asset/imgs/gitinstall5.png)
+> ![Janela da definição do nome por defeito do branch principal](./assets/imgs/gitinstall5.png)
  
 [Índice](../readme.md)
