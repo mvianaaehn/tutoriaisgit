@@ -24,7 +24,7 @@ Quando se entende que o projeto está pronto para publicação ou se pretende co
 >
 > ![Git status](./assets/imgs/gitstatus.png)
 >
-> Como se pode ver, existe um ficheiro monitorizado que foi modificado (1)  e um ficheiro ainda não monitorizado pelo Git (2).
+> Como se pode ver, existe um ficheiro monitorizado que foi modificado (1)  e uma pasta e seu conteúdo ainda por monitorizar (2).
 >
 
 2. Havendo ficheiros por monitorizar ou alterações em ficheiros já monitorizados, deve ativar-se a monitorização e preparar os ficheiros alterados para registo, através do seguinte comando:
