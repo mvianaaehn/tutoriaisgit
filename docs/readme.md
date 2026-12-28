@@ -31,3 +31,5 @@ Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o 
 [Monitorizar o histórico de *commits* (Terminal)](./gestaoreposterminal/gitstatus.md)
 
 [Formas de obter um repositório público do GitHub](./gestaoreposterminal/obterrepogithub.md)
+
+[Clonar um repositório do GitHub pelo terminal](./gestaoreposterminal/clonerepoterminal.md)
