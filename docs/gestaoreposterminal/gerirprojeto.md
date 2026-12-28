@@ -1,5 +1,5 @@
 
-# Gerir um projeto com o Git
+# Ciclo básico de gestão do repositório (Terminal)
 ---
 
 ## Breve descrição do processo de gestão do repositório

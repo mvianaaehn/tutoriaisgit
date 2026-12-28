@@ -25,3 +25,5 @@ Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o 
 [Configurações Globais relevantes do Git (Terminal)](./gestaoreposterminal/configglobais.md)
 
 [Inicializar um repositorio local (Terminal)](./gestaoreposterminal/criarrepolocal.md)
+
+[Ciclo básico de gestão do repositório local (Terminal)](./gestaoreposterminal/gerirprojeto.md)
