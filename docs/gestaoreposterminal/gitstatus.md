@@ -1,4 +1,4 @@
-# Monitorizar o histórico de *commits*
+# Monitorizar o histórico de *commits* (Terminal)
 
 O Git permite aceder com facilidade ao histórico de *commits* através do seguinte comando:
 

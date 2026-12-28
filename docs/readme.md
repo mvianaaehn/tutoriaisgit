@@ -27,3 +27,6 @@ Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o 
 [Inicializar um repositorio local (Terminal)](./gestaoreposterminal/criarrepolocal.md)
 
 [Ciclo básico de gestão do repositório local (Terminal)](./gestaoreposterminal/gerirprojeto.md)
+
+[Monitorizar o histórico de *commits* (Terminal)](./gestaoreposterminal/gitstatus.md)
+
