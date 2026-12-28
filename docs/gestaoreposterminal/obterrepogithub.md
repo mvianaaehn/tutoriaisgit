@@ -1,4 +1,4 @@
-# Obter um repositório público do GitHub
+# Formas de obter um repositório público do GitHub
 
 Como se pode ver na imagem a seguir, existem três formas de obter/clonar um repositório do GitHub, recorrendo ao menu [<> Code]:
 

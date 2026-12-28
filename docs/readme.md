@@ -30,4 +30,4 @@ Este espaço permite aceder aos diversos tutoriais que ajudam a trabalhar com o 
 
 [Monitorizar o histórico de *commits* (Terminal)](./gestaoreposterminal/gitstatus.md)
 
-[Obter um repositório público do GitHub](./gestaoreposterminal/obterrepogithub.md)
+[Formas de obter um repositório público do GitHub](./gestaoreposterminal/obterrepogithub.md)
